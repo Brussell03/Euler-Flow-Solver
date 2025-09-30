@@ -1,0 +1,6 @@
+The goal of this project was to develop and utilize a Computational Fluid Dynamics (CFD) code to simulate inviscid, compressible flow governed by the Euler equations. This simulates flow through a 2D channel featuring two symmetric bumps using a finite volume method based on the Euler equations. The Jameson-Schmidt-Turkel (JST) scheme was employed for numerical stability. Simulations were conducted for inlet Mach numbers of 0.3, 0.5, and 0.7 using three different structured grids (coarse: 51x11, medium: 101x21, fine: 201x41). This code assesses the grid independence of the solutions by examining residual convergence, Mach number contours, and pressure forces on the lower bump.
+
+<img width="1920" height="1152" alt="contour_M_0_7_dim_201_41" src="https://github.com/user-attachments/assets/a55408c3-f717-4c52-ae1a-338bbfbca184" />
+<img width="1920" height="960" alt="grid_dim_201_41" src="https://github.com/user-attachments/assets/79026a77-027b-4f7c-bb17-4f074b60af3b" />
+<img width="1228" height="921" alt="frc_M_0_7_dim_201_41" src="https://github.com/user-attachments/assets/4d56fe81-a87a-496c-b1ea-3e2d9108d881" />
+<img width="1228" height="921" alt="res_M_0_7_dim_201_41" src="https://github.com/user-attachments/assets/f26c73a0-24a5-4e22-a380-de0fcdade467" />
